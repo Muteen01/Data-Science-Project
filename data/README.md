@@ -1,0 +1,1 @@
+The current source CSV is header-only. Add real cleaned observations to clean/cleaned_phones.csv after completing the collection and cleaning workflow. Never inflate record counts with duplicate or synthetic rows.

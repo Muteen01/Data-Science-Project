@@ -1,0 +1,20 @@
+{
+  "UrduPoint": {
+    "enabled": true,
+    "urls": [
+      "https://www.urdupoint.com/mobile/price-changes.html"
+    ]
+  },
+  "WhatMobile": {
+    "enabled": false,
+    "urls": []
+  },
+  "PriceOye": {
+    "enabled": false,
+    "urls": []
+  },
+  "SBP": {
+    "enabled": false,
+    "urls": []
+  }
+}

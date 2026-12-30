@@ -1,0 +1,5 @@
+Streamlit Community Cloud:
+- Repository: Muteen01/Data-Science-Project (or the repository containing this folder)
+- Main file path: app.py
+- Python dependencies: requirements.txt
+- Required runtime files: data/clean/cleaned_phones.csv and models/dropalert_model.joblib
